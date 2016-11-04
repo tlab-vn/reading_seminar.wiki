@@ -10,6 +10,7 @@
 2. Hiểu được ý tưởng cơ bản của các phương pháp
 
 #### Cách thực hiện
+Mỗi người chọn một số để tìm hiểu trước, sau đó trình bày lại cho mọi người. Sau đó cùng thảo luận.
 #### Lịch
 
 
