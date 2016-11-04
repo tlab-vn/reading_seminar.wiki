@@ -5,11 +5,11 @@
 3. Trình bày các topic liên quan đến Machine Learning, Data Mining, etc.
 
 ## Về học Machine Learning
-1. Mục tiêu
+#### Mục tiêu
    1. Biết được các phương pháp cơ bản trong Machine Learning
    2. Hiểu được ý tưởng cơ bản của các phương pháp
-2. Cách thực hiện
-3. Lịch
+#### Cách thực hiện
+#### Lịch
 
 
 (Nguyễn Thái Bình)
