@@ -6,8 +6,9 @@
 
 ## Về học Machine Learning
 #### Mục tiêu
-   1. Biết được các phương pháp cơ bản trong Machine Learning
-   2. Hiểu được ý tưởng cơ bản của các phương pháp
+1. Biết được các phương pháp cơ bản trong Machine Learning
+2. Hiểu được ý tưởng cơ bản của các phương pháp
+
 #### Cách thực hiện
 #### Lịch
 
