@@ -15,9 +15,8 @@
 2. Thời gian trình bày: <= 1 hour, thời gian thảo luận: <= 1 hour
 
 ### Lịch thực hiện
-Chiều thứ 6 hàng tuần, 15:00~17:00
 
-	Thứ 6, 15 ~ 17:00	Presentation: 1 hour	Discussion: 1 hour		
+	   Thứ 6, 15:00 ~ 17:00	 Presentation: 1 hour	Discussion: 1 hour		
 |Lec	|Content	|Person in charge	|Chair - Summarize	|Day	|Time|
 |---|---|---|---|---|---|
 |1	|Linear Regression - One Variable	|Bình	|Vân	|11-Nov	|15:00 ~ 17:00|
