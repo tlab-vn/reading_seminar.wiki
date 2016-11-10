@@ -14,7 +14,7 @@
 1. Mỗi người chọn một số để tìm hiểu trước, sau đó trình bày lại cho mọi người rồi cùng thảo luận
 2. Thời gian trình bày: <= 1 hour, thời gian thảo luận: <= 1 hour
 #### Lịch thực hiện
-
+Chiều thứ 6 hàng tuần, 15:00~17:00
 
 
 (Nguyễn Thái Bình)
