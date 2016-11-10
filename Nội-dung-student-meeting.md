@@ -10,8 +10,10 @@
 2. Hiểu được ý tưởng cơ bản của các phương pháp
 
 #### Cách thực hiện
-Mỗi người chọn một số để tìm hiểu trước, sau đó trình bày lại cho mọi người. Sau đó cùng thảo luận.
-#### Lịch
+1. Mỗi người chọn một số để tìm hiểu trước, sau đó trình bày lại cho mọi người rồi cùng thảo luận
+2. Thời gian trình bày: <= 1 hour, thời gian thảo luận: <= 1 hour
+#### Lịch thực hiện
+
 
 
 (Nguyễn Thái Bình)
