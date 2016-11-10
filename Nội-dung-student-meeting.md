@@ -8,6 +8,7 @@
 #### Mục tiêu
 1. Biết được các phương pháp cơ bản trong Machine Learning
 2. Hiểu được ý tưởng cơ bản của các phương pháp
+3. Nắm được ưu, nhược điểm của các phương pháp
 
 #### Cách thực hiện
 1. Mỗi người chọn một số để tìm hiểu trước, sau đó trình bày lại cho mọi người rồi cùng thảo luận
