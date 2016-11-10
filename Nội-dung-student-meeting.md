@@ -5,16 +5,16 @@
 3. Trình bày các topic liên quan đến Machine Learning, Data Mining, etc.
 
 ## Về học Machine Learning
-#### Mục tiêu
+### Mục tiêu
 1. Biết được các phương pháp cơ bản trong Machine Learning
 2. Hiểu được ý tưởng cơ bản của các phương pháp
 3. Nắm được ưu, nhược điểm của các phương pháp
 
-#### Cách thực hiện
+### Cách thực hiện
 1. Mỗi người chọn một số để tìm hiểu trước, sau đó trình bày lại cho mọi người rồi cùng thảo luận
 2. Thời gian trình bày: <= 1 hour, thời gian thảo luận: <= 1 hour
 
-#### Lịch thực hiện
+### Lịch thực hiện
 Chiều thứ 6 hàng tuần, 15:00~17:00
 
 
