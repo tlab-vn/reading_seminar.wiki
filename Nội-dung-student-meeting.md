@@ -17,7 +17,7 @@
 ### Lịch thực hiện
 
     Thứ 6 hàng tuần, 15:00 ~ 17:00	 Presentation: 1 hour	Discussion: 1 hour		
-|Lec	|Content	|Person in charge	|Chair - Summarize	|Day	|Time|
+|Lec	|Content	|Person in charge	|Chair	|Day	|Time|
 |---|---|---|---|---|---|
 |1	|Linear Regression - One Variable	|Bình	|Vân	|11-Nov	|15:00 ~ 17:00|
 |2	|Linear Regression - Multiple Variables	|Bình	|Nghiệp	|18-Nov	|15:00 ~ 17:00|
