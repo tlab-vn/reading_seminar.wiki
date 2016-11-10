@@ -17,5 +17,19 @@
 ### Lịch thực hiện
 Chiều thứ 6 hàng tuần, 15:00~17:00
 
+	Thứ 6, 15 ~ 17:00	Presentation: 1 hour	Discussion: 1 hour		
+|Lec	|Content	|Person in charge	|Chair - Summarize	|Day	|Time|
+|---|---|---|---|---|---|
+|1	|Linear Regression - One Variable	|Bình	|Vân	|11-Nov	|15:00 ~ 17:00|
+|2	|Linear Regression - Multiple Variables	|Bình	|Nghiệp	|18-Nov	|15:00 ~ 17:00|
+|3	|Logistic Regression	|Bình	|Tùng	|25-Nov	|15:00 ~ 17:00|
+|4	|Neural Network - Representation	|Nghiệp	|Bình	|2-Dec	|15:00 ~ 17:00|
+|5	|Neural Network - Learning	|Nghiệp	|Vân	|9-Dec	|15:00 ~ 17:00|
+|6	|Deep Learning	|Nghiệp	|Tùng	|16-Dec	|15:00 ~ 17:00|
+|7	|Support Vector Machine	|Tùng	|Nghiệp	|6-Jan	|15:00 ~ 17:00|
+|8	|Unsupervised Learning	|Vân	|Bình	|13-Jan	|15:00 ~ 17:00|
+|9	|Anomaly Detection	|Tùng	|Vân	|20-Jan	|15:00 ~ 17:00|
+|10	|Large Scale Machine Learning	|Vân	|Tùng	|27-Jan	|15:00 ~ 17:00|
+
 
 (Nguyễn Thái Bình)
