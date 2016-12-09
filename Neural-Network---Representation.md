@@ -14,3 +14,6 @@ $h(x)=\frac{1}{1+e^{-x}}$
 2. Hàm RecLU
 3. Hàm tanh
 4. Hàm softplus
+
+Người ta đã chứng minh được rằng một NN có thể xấp xỉ được một hàm bất kỳ. (Tham khảo: http://neuralnetworksanddeeplearning.com/chap4.html).
+
