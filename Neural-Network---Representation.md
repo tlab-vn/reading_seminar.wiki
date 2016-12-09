@@ -15,5 +15,7 @@ $h(x)=\frac{1}{1+e^{-x}}$
 3. Hàm tanh
 4. Hàm softplus
 
-Người ta đã chứng minh được rằng một NN có thể xấp xỉ được một hàm bất kỳ. (Tham khảo: http://neuralnetworksanddeeplearning.com/chap4.html).
+Trong NN, đầu ra của 1 lớp là đầu vào của lớp tiếp theo.
+
+Người ta đã chứng minh được rằng một NN có thể xấp xỉ được một hàm bất kỳ, hoặc phân bố của một dữ liệu bất kỳ. (Tham khảo: http://neuralnetworksanddeeplearning.com/chap4.html), bằng cách thay đổi số lớp ẩn và số nút trong 1 lớp ẩn.
 
