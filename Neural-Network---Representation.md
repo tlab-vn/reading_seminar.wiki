@@ -8,6 +8,9 @@ Logistic unit: Mỗi neural thực hiện 1 hàm logistic.
 Một số activate function hay dùng:
 
 1. Hàm logistics
+
+$h(x)=\frac{1}{1+e^{-x}}$
+
 2. Hàm RecLU
 3. Hàm tanh
 4. Hàm softplus
